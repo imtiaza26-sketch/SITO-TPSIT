@@ -121,7 +121,7 @@ footer {
   margin-bottom: 10px;
 }
 .intro-container {
-  position: relative;
+  position: relative; /*Sposta un elemento dalla sua posizione normale.*/
   width: 100%;
 }
 
@@ -132,10 +132,11 @@ footer {
 }
 
 .intro-immagine {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: calc(50% + 10px);
+  position: absolute; /*Serve a far occupare all'immagine tutta l'altezza del contenitore.*/
+  top: 0; /*parte dall'alto*/
+  bottom: 0; /*arriva fino in fondo*/
+  left: calc(50% + 10px); /*calc fa dei calcoli matematici in CSS, qua lascia metà dello spazio al testo, togliendo 10px.
+E posiziona l'immagine dopo il testo, lasciando 20px di distanza.*/
   right: 0;
   overflow: hidden;
   border-radius: 8px;
@@ -143,7 +144,7 @@ footer {
 
 .intro-immagine img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: 100%; /*fa riempire all'immagine tutta l'altezza disponibile.*/
+  object-fit: cover; /*Ritaglia l'immaginesenza deformarla*/
   display: block;
 }
