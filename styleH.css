@@ -148,3 +148,15 @@ E posiziona l'immagine dopo il testo, lasciando 20px di distanza.*/
   object-fit: cover; /*Ritaglia l'immaginesenza deformarla*/
   display: block;
 }
+
+.teoria-container {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+}
+
+.teoria, .esempi {
+    width: 50%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
