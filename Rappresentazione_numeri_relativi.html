@@ -162,9 +162,59 @@
       <div class="teoria-container">
         <section id="CA2" class="sezioni teoria">
           <h2>Complemento a 2</h2>
+		  <p>
+			È lo <b>standard</b> usato oggi da tutti i computer moderni per rappresentare i numeri binari positivi e negativi. Ma come funziona?
+		  </p>
+		  <ul>
+			<li>
+				Si invertono tutti i bit (come nel CA1)
+			</li>
+			<li>
+				Si aggiunge <strong>+1</strong> al risultato. Il bit più a sinistra indica sempre il segno
+			</li>
+		  </ul>
+		  <p>
+			Perché è migliore del CA1?
+		  </p>
+		  <ul>
+			<li>
+				<strong>Un solo zero</strong>: Elimina definitivamente il problema del -0
+			</li>
+			<li>
+				<strong>Somme dirette e veloci</strong>: Nelle addizioni, se un bit va in overflow fuori a sinistra, si scarta semplicemente
+			</li>
+		  </ul>
         </section>
         <section class="sezioni esempi">
           <h2>Esempi</h2>
+		  <p>
+			Proviamo a fare <strong>-3<sub>(10)</sub></strong>:
+		  </p>
+		  <ul>
+			<li>
+				Convertiamo <b>+3</b>: <i>0011<sub>(2)</sub></i>
+			</li>
+			<li>
+				<b>Invertiamo</b> i bit: <i>1100<sub>(2)</sub></i>
+			</li>
+			<li>
+				<strong>Aggiungiamo</strong> 1: 1100 + 1 = <i>1101<sub>(2)</sub></i>
+			</li>
+		  </ul>
+		  <p>
+			Ora proviamo il caso del doppio 0
+		  </p>
+		  <ul>
+			<li>
+				Invertiamo i bit: <i>1111<sub>(2)</sub></i>
+			</li>
+			<li>
+				Aggiungiamo 1: 1111 + 1 = <i><mark>1</mark>0000<sub>(2)</sub></i>
+			</li>
+		  </ul>
+		  <p>
+			L'1 che avanza a sinistra <strong>si butta via</strong>! Risultato: 0<sub>(10)</sub> = 0000<sub>(2)</sub>
+		  </p>
         </section>
       </div>
       <div class="teoria-container">
