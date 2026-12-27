@@ -160,3 +160,17 @@ E posiziona l'immagine dopo il testo, lasciando 20px di distanza.*/
     box-sizing: border-box;
     margin-bottom: 10px;
 }
+
+.hr {
+    border: none;
+    height: 7px;
+    background-color: #000066;
+    border-radius: 999px;
+}
+
+.hr2 {
+  	border: none;
+    height: 4px;
+    background-color: #0099B8;
+    border-radius: 999px;
+}
