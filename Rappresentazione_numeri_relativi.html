@@ -106,9 +106,57 @@
       <div class="teoria-container">
         <section id="CA1" class="sezioni teoria">
           <h2>Complemento a 1</h2>
+          <p>
+		        È un metodo di rappresentazione usato per i <strong>numeri binari con segno</strong> (positivi e negativi).
+		      </p>
+		      <p>
+			      Per rendere negativo un numero positivo, basta <strong>invertire</strong> tutti i suoi bit (ogni 0 diventa 1 e viceversa). Il bit più a sinistra(<i>MSB</i>) indica il segno (0 = positivo, 1 = negativo).
+		      </p>
+		      <p>
+		      	I <b>difetti principali</b> sono due:
+		      </p>
+		      <ul>
+			      <li>
+			      	<strong>Il doppio zero</strong>: Lo zero ha due rappresentazioni diverse (+0 e -0), costringendo il processore a controlli extra.
+		      	</li>
+		      	<li>
+			      	<strong>Il riporto circolare</strong>: Nelle somme, se un bit "trabocca" a sinistra, non si scarta ma va nuovamente sommato alla prima cifra a destra, complicando i circuiti hardware.
+		      	</li>
+		      </ul>
+		      <p>
+		      	Per la presenza di questi difetti, il <strong>CA1</strong> non è quasi mai utilizzato ed è stato sostituito con il <strong>complemento a due</strong>, che è nettamente migliore e non riscontra questi problemi.
+		      </p>
         </section>
         <section class="sezioni esempi">
           <h2>Esempi</h2>
+          <p>
+		      	Cominciamo con un esempio semplice:
+		      </p>
+		      <ul>
+		      	<li>
+		      		Per rappresentare <strong>+3</strong> in binario (4 bit) si scrive -> <i>0011</i>.
+		      	</li>
+		      	<li>
+		      		Per ottenere <strong>-3</strong>, invertiamo tutti i bit: diventa -> <i>1100</i>.
+	      		</li>
+	    	  </ul>
+	    	  <p>
+	      		In questo caso si può notare che il primo bit a sinistra indica il <b>segno</b> (1 = negativo).
+	    	  </p>
+	    	  <p>
+		      	Ora facciamo un caso con uno dei due problemi:
+		      </p>
+		      <ul>
+		      	<li>
+		      		<strong>+0</strong> si scrive con tutti zeri: <i>0000</i>.
+			      </li>
+		      	<li>
+		      		Se invertiamo i bit per fare <strong>-0</strong>, otteniamo tutti uno: <i>1111</i>.
+		      	</li>
+		      </ul>
+		      <p>
+		      	Nel computer, avere due codici diversi per la stessa cosa è un difetto perché costringe la macchina a controllare sempre entrambi.
+		      </p>
         </section>
       </div>
       <div class="teoria-container">
