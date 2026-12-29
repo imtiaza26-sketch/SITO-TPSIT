@@ -240,15 +240,59 @@
       </div>
       <div class="teoria-container">
         <section id="Eccesso" class="sezioni teoria">
-          <h2 class="bottom">Eccesso alla 2n-1</h2>
+          <h2 class="bottom">Eccesso alla 2<sup>n-1</sup></h2>
+		  <p>
+            La rappresentazione in eccesso alla 2<sup>n-1</sup> è un metodo
+            utilizzato per rappresentare numeri positivi e negativi in binario.
+            A differenza del Modulo e Segno, non utilizza un bit dedicato al
+            segno, ma aggiunge un valore fisso, chiamato eccesso o bias, al
+            numero originale.
+          </p>
+          <p>
+            Per ottenere la rappresentazione binaria, bisogna sommare al numero
+            originale il valore dell'eccesso, calcolato con la formula 2ⁿ⁻¹,
+            dove n indica il numero di bit utilizzati. Successivamente, il
+            risultato della somma viene convertito in binario.
+          </p>
+          <p><strong>Vantaggi</strong>:</p>
+          <ul>
+            <li>Non esistono due rappresentazioni dello zero.</li>
+            <li>Non serve un bit dedicato al segno.</li>
+            <li>
+              La rappresentazione è semplice da utilizzare per alcuni confronti
+              numerici.
+            </li>
+		  </ul>
         </section>
         <section class="sezioni esempi">
           <h2 class="bottom">Esempi</h2>
+		  <p>
+            <span class="grassetto">Primo esempio</span>: rappresentare +5
+          </p>
+          <ul>
+            <li>
+              Si somma 5 + 128 = 133.
+            </li>
+            <li>
+              Convertendo 133 in binario si ottiene
+              <span class="evidenzia-grigio">10000101</span>.
+            </li>
+          </ul>
+          <p>
+            <span class="grassetto">Secondo esempio</span>: rappresentare −5
+          </p>
+          <ul>
+            <li>Si somma −5 + 128 = 123.</li>
+            <li>
+              Convertendo 123 in binario si ottiene
+              <span class="evidenzia-grigio">01111011</span>.
+            </li>
+		  </ul>
         </section>
       </div>
     </main>
     <footer>
-      <p>testo del footer</p>
+      <p>TPSIT – Sistemi di comunicazione</p>
     </footer>
   </body>
 </html>
