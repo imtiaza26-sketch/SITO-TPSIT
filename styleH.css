@@ -1,6 +1,8 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
   background-color: #F0F0FF;
+  margin: 0;
+  padding: 15px;
 }
 
 header {
@@ -10,7 +12,7 @@ header {
   border-radius: 8px;
   display: flex;
   align-items: center;      
-  justify-content: flex-end;  
+  justify-content: center;  
   gap: 20px;     
   border-bottom: 10px solid #0099B8;
 }
@@ -29,10 +31,11 @@ header h1 {
 nav {
   background-color: white;
   padding: 8px 5px; 
-  margin-top: 10px;
-  margin-bottom: 10px;
   border-radius: 8px;
   border: 1px solid grey;
+  max-width: 1200px;
+  margin: 10px auto;
+  box-sizing: border-box;
 }
 
 nav ul.menu {
@@ -108,11 +111,15 @@ footer {
   background-color:#000066;
   color: white;
   padding: 30px 20px;
+  border-radius: 8px;
   display: flex;
   align-items: center;       
+  justify-content: center;
   gap: 20px;     
   border-top: 10px solid #0099B8;
-  margin: 0 0 0 0;
+  max-width: 1200px;
+  margin: 15px auto 0 auto;
+  box-sizing: border-box;
 }
 .sezioni{
   border-radius: 8px;
@@ -172,10 +179,19 @@ E posiziona l'immagine dopo il testo, lasciando 20px di distanza.*/
   padding-left: 3px;
 }
 
-.green{
+.evidenzia-verde{
   background-color: #A8E4A0;
 }
 
-.red{
+.evidenzia-rosso{
   background-color: #FA8072;
 }
+
+.grassetto{
+  font-weight: bold;
+}
+
+.evidenzia-grigio{
+  background-color: #C5C6C7;
+}
+
